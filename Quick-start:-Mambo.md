@@ -1,6 +1,10 @@
-## Using the pyparrot library
+## Using the pyparrot library on the Mambo
 
-If you want to use wifi for either the Mambo or the Bebop, you need to connect your controling device (laptop, computer, etc) to the wifi for the drone.  If you want to use BLE, you will first need to find the BLE address of your Mambo.  BLE permissions on linux require that this command run in sudo mode.  To this this, from the directory where you installed the pyparrot code, type:
+### wifi
+If you are using the wifi (e.g. Mambo FPV), you need to connect your controling device (laptop, computer, etc) to the wifi for the drone.  Look for a wifi network named Mambo_number where number changes for each drone.  
+
+### BLE
+If you want to use BLE, you will first need to find the BLE address of your Mambo.  BLE permissions on linux require that this command run in sudo mode.  To this this, from the directory where you installed the pyparrot code, type:
 
 ```
 sudo python findMambo.py
