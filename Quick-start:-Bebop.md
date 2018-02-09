@@ -23,3 +23,10 @@ python examples/demoBebopDirectFlight.py
 
 The bebop can also be directly controlled for roll, pitch, yaw, and vertical.  This program demonstrates the use of all 4 of  these directions.  Be sure to run this in a large enough space!
 
+### [demoBebopIndoors.py](https://github.com/amymcgovern/pyparrot/blob/master/examples/demoBebopIndoors.py)
+
+```
+python examples/demoBebopIndoors.py
+```
+
+A small indoor demo.  Still make sure you are running in a safe space!  Takes off, turns, and lands.
