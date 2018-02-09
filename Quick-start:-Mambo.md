@@ -18,7 +18,6 @@ I have provided a set of [example](https://github.com/amymcgovern/pyparrot/tree/
 
 I have provided four demo programs for the Mambo and two for the Bebop. 
 
-* **Mambo**
    * [demoMamboTricks.py](https://github.com/amymcgovern/pyparrot/blob/master/examples/demoMamboTricks.py) 
 
       ```
