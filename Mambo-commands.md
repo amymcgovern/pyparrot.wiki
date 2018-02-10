@@ -25,7 +25,13 @@ Each of the commands available to control the mambo is listed below with its doc
 
 ## Mambo sensors:
 
-All of the sensor data that is passed back to the program is saved.  Note that Parrot sends back more information via wifi than via BLE, due to the limited BLE bandwidth.  The sensors are saved in Mambo.sensors.  This is an instance of a MamboSensors class, which can be seen at the top of the Mambo.py file.  The sensors are:
+All of the sensor data that is passed back to the program is saved.  Note that Parrot sends back more information via wifi than via BLE, due to the limited BLE bandwidth.  The sensors are saved in Mambo.sensors.  This is an instance of a MamboSensors class, which can be seen at the top of the Mambo.py file.  
+
+The easiest way to interact with the sensors is to call:
+
+* ```mambo.set_user_sensor_callback(function, args)```. This sets a user callback function with optional arguments that is called each time a sensor is updated. 
+
+The sensors are:
 
 * battery (defaults to 100 and stays at that level until a real reading is received from the drone)  
 * flying_state: This is updated as frequently as the drone sends it out and can be one of "landed", "takingoff", "hovering", "flying", "landing", "emergency", "rolling", "init".  These are the values as specified in [minidrone.xml](https://github.com/amymcgovern/pyparrot/blob/master/commandsandsensors/minidrone.xml)
@@ -38,4 +44,3 @@ All of the sensor data that is passed back to the program is saved.  Note that P
 * quaternion_w, quaternion_x, quaternion_y, quaternion_z, quaternion_ts: wifi only.  Quaternion as estimated from takeoff (which is set to 0). Ranges from -1 to 1. ts is the timestamp where this was valid.
 * ```get_estimated_z_orientation()```: returns the estimated orientation using the unit quaternions.  Note that 0 is the direction the drone is facing when you boot it up
 * sensors_dict: all other sensors are saved by name in a dictionary.  The names come from the [minidrone.xml](https://github.com/amymcgovern/pyparrot/blob/master/commandsandsensors/minidrone.xml) and [common.xml](https://github.com/amymcgovern/pyparrot/blob/master/commandsandsensors/common.xml). 
-
