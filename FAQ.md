@@ -1,4 +1,10 @@
-## FAQ on common errors:
+# FAQ on common errors:
+
+## Help!  My drone does takeoff and landing but nothing else
+
+Likely you have the remote controller on and attached!  For some reason, if the remote is on, it will allow the python code to takeoff & land but no other commands will work.  Turn off the remote and your code should work fine!
+
+## Help, I'm getting errors connecting to the drone
 
 There are two common errors that I see when flying.  One requires the drone to reboot and one requires the computer controlling the drone to reboot.  
 
