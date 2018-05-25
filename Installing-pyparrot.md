@@ -52,5 +52,8 @@ Software requirements are listed below by type of connection to the drone.
 
 ## Installing
 
-To install the pyparrot code, download the latest release (go to the releases tab above).
+To install pyparrot, type:
+```
+pip install pyparrot
+```
 
