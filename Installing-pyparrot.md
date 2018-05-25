@@ -10,6 +10,15 @@
 
 * Parrot Bebop 2: The Bebop interface was tested on a Bebop 2 using a laptop with wifi (any wifi enabled device should work).
 
+## Installing
+
+To install pyparrot, type:
+```
+pip install pyparrot
+```
+
+Note that this will install untangle if it is not already installed.  The connection support needs to be installed manually by which type of connection you want.  This is described below.
+
 ### Software
 
 Software requirements are listed below by type of connection to the drone.
@@ -49,11 +58,3 @@ Software requirements are listed below by type of connection to the drone.
    sudo pip install bluepy
    sudo apt-get update
    ```
-
-## Installing
-
-To install pyparrot, type:
-```
-pip install pyparrot
-```
-
