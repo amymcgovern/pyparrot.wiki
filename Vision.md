@@ -29,3 +29,9 @@ As with the Bebop, the Mambo's default mode is to demo vision without flying.  C
 This approach uses the libraries available in the VLC program to process the images instead.  Because this can be done entirely in memory (and not writing out to disk), the delay is minimized.  If you have a need for the full image stream after your flight, you likely should choose the ffmpeg approach. If you simply want to use the vision, this approach may work better for you since you don't have the disk delay and you don't introduce the issues with the images subdirectory.  The other advantage of this approach is that you get a real-time video stream of what the drone is seeing.  
 
 **To make this approach work, you MUST install the VLC client version 3.0.1 or greater.**  Installing only libvlc is not needed (the source is included with pyparrot) and it will not work.  Installing the client installs extra software that the livvlc python library requires.
+
+There are two example programs, one for the bebop and one for the mambo.  Both show the window opened by this approach and the way that a user can run their own code by assigning code to the Run button.
+
+* [examples/demoMamboVisionGUI.py](https://github.com/amymcgovern/pyparrot/blob/master/examples/demoMamboVisionGUI.py) 
+
+* [examples/demoBebopVision.py](https://github.com/amymcgovern/pyparrot/blob/master/examples/demoBebopVisionGUI.py)
