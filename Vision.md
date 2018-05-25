@@ -1,4 +1,4 @@
-Vision uses a common interface for the Mambo and the Bebop.  The code can be found in [DroneVision.py](https://github.com/amymcgovern/pyparrot/blob/master/DroneVision.py).  Running the vision code requires both the ffmpeg software and the opencv package.
+The vision system uses a common interface for the Mambo and the Bebop.  There are two approaches to the vision.  The first is in [DroneVision.py](https://github.com/amymcgovern/pyparrot/blob/master/DroneVision.py).  Running the vision code requires both the ffmpeg software and the opencv package.
 
 Because the connection from opencv directly to the vision streams (RTSP for Mambo and RTP for Bebop) was not reliable, we chose to directly interface with ffmpeg and then use opencv on the output from ffmpeg.  ffmpeg is able to directly decode the streams and re-encode them as pngs.  Right now, each frame is saved to disk. This does introduce a delay of around 0.5-0.75 seconds in our testing.  We aim to improve this delay in future releases.
 
